@@ -8,3 +8,9 @@
 [submodule "ferrn"]
 	path = ferrn
 	url = https://github.com/huizezhang-sherry/ferrn
+[submodule "tidyindex"]
+	path = tidyindex
+	url = https://github.com/huizezhang-sherry/tidyindex
+[submodule "tines"]
+	path = tines
+	url = https://github.com/huizezhang-sherry/tines
